@@ -7,4 +7,4 @@ Instalador do aplicativo agiOPA! para Android 8 ou mais novo.
 
 Aqui fica só o arquivo de instalação de cada versão, com a versão no nome. Depois de instalado, o aplicativo se atualiza por dentro.
 
-Desenvolvido por Carlos Willams.
+Desenvolvido por CW.
